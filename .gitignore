@@ -1,0 +1,20 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# Node / Python / build artifacts
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary renders / outputs
+*.mp4
+*.mov
+*.wav
+*.mp3
+frames/
+tmp/
